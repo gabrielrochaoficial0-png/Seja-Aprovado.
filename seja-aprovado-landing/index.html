@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Seja Aprovado — Mentoria Premium para Concursos Públicos</title>
+  <meta name="description" content="Mentoria personalizada para concursos públicos com cronograma exclusivo, acompanhamento contínuo e método validado por aprovados. Comece hoje." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Seja Aprovado" />
+
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sejaaprovado.com.br/" />
+  <meta property="og:title" content="Seja Aprovado — Mentoria Premium para Concursos Públicos" />
+  <meta property="og:description" content="Cronograma exclusivo, acompanhamento individualizado e método aprovado. Pare de estudar no escuro e comece a estudar com estratégia." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Seja Aprovado — Mentoria Premium para Concursos Públicos" />
+  <meta name="twitter:description" content="Cronograma exclusivo, acompanhamento individualizado e método aprovado." />
+  <meta name="twitter:image" content="assets/og-image.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a
+    href="https://wa.me/558187964044"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.1 1.508 5.83L.057 23.945l6.304-1.427A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.86 9.86 0 01-5.03-1.376l-.36-.214-3.742.846.883-3.63-.235-.373A9.838 9.838 0 012.106 12C2.106 6.533 6.533 2.106 12 2.106S21.894 6.533 21.894 12 17.467 21.894 12 21.894z"/>
+    </svg>
+  </a>
+
+  <!-- BACK TO TOP -->
+  <button
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Voltar ao topo da página"
+    onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- NAVBAR -->
+  <header class="navbar" role="banner">
+    <nav class="navbar__inner container" aria-label="Navegação principal">
+      <a href="#" class="navbar__logo" aria-label="Seja Aprovado — Página inicial">
+       <img src="assets/logo.png" alt="Seja Aprovado" height="36" />
+        <div class="navbar__logo-text">
+          <strong>SEJA APROVADO</strong>
+          <small>Mentoria para Concursos</small>
+        </div>
+      </a>
+      <a
+        href="https://wa.me/558187964044"
+        class="btn btn--primary btn--sm"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Quero minha aprovação — abrir WhatsApp"
+      >
+        Quero minha aprovação
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="hero__inner container">
+
+        <div class="hero__content">
+          <span class="hero__eyebrow">Metodologia validada por aprovados</span>
+
+          <h1 class="hero__title" id="hero-heading">
+            Pare de estudar no escuro.<br />
+            <span class="text-accent">Passe no concurso</span> com um plano criado exclusivamente para você.
+          </h1>
+
+          <p class="hero__subtitle">
+            Cronograma personalizado, acompanhamento individualizado e estratégia focada no seu edital. Cada semana com direção. Cada hora de estudo com propósito.
+          </p>
+
+          <ul class="hero__benefits" role="list" aria-label="Benefícios da mentoria">
+            <li class="hero__benefit-item">
+              <span class="benefit-icon" aria-hidden="true">✔</span>
+              Cronograma individual e adaptável
+            </li>
+            <li class="hero__benefit-item">
+              <span class="benefit-icon" aria-hidden="true">✔</span>
+              Mentoria personalizada com especialistas
+            </li>
+            <li class="hero__benefit-item">
+              <span class="benefit-icon" aria-hidden="true">✔</span>
+              Correção de rota em tempo real
+            </li>
+            <li class="hero__benefit-item">
+              <span class="benefit-icon" aria-hidden="true">✔</span>
+              Método comprovado por aprovados
+            </li>
+            <li class="hero__benefit-item">
+              <span class="benefit-icon" aria-hidden="true">✔</span>
+              Organização total dos seus estudos
+            </li>
+            <li class="hero__benefit-item">
+              <span class="benefit-icon" aria-hidden="true">✔</span>
+              Acompanhamento contínuo até a prova
+            </li>
+          </ul>
+
+          <a
+            href="https://wa.me/558187964044"
+            class="btn btn--primary btn--lg btn--cta"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Quero garantir minha vaga — abrir WhatsApp"
+          >
+            QUERO GARANTIR MINHA VAGA
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <p class="hero__trust">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            Vagas limitadas · Sem compromisso · Resposta em até 5 minutos
+          </p>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__video-wrapper">
+            <div class="hero__video-label" aria-hidden="true">Apresentação da Mentoria</div>
+            <iframe
+              class="hero__video"
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Conheça a Mentoria Seja Aprovado — Como funciona, cronogramas e metodologia"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p class="hero__video-caption">
+            Assista e entenda como o seu cronograma personalizado vai transformar sua preparação.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="benefits" id="beneficios" aria-labelledby="benefits-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">O que você recebe</span>
+          <h2 class="section-title" id="benefits-heading">Tudo que você precisa para ser aprovado, em um único lugar</h2>
+          <p class="section-subtitle">Cada recurso foi desenvolvido para eliminar o desperdício de tempo e maximizar seus resultados.</p>
+        </div>
+
+        <div class="benefits__grid" role="list">
+
+          <article class="benefit-card" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Planejamento Individual</h3>
+            <p class="benefit-card__description">Cada aluno recebe um cronograma exclusivo construído com base no seu edital, disponibilidade e pontos de melhoria.</p>
+          </article>
+
+          <article class="benefit-card" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Estratégia Inteligente</h3>
+            <p class="benefit-card__description">Método focado 100% no edital do seu concurso. Sem desperdício de tempo com conteúdo irrelevante.</p>
+          </article>
+
+          <article class="benefit-card" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Disciplina e Rotina</h3>
+            <p class="benefit-card__description">Rotina de estudos organizada, semana a semana, para você manter a constância e acelerar sua aprovação.</p>
+          </article>
+
+          <article class="benefit-card" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Mentoria Próxima</h3>
+            <p class="benefit-card__description">Acompanhamento real durante toda a preparação. Tire dúvidas, receba feedback e ajuste sua rota quando necessário.</p>
+          </article>
+
+          <article class="benefit-card" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Resultados Reais</h3>
+            <p class="benefit-card__description">Técnicas utilizadas por candidatos que já foram aprovados. Sem teoria vazia. Apenas o que realmente funciona.</p>
+          </article>
+
+          <article class="benefit-card" role="listitem">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Correção de Rota</h3>
+            <p class="benefit-card__description">Monitoramos seu desempenho e ajustamos o plano sempre que necessário. Você nunca estará estagnado.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUE ESCOLHER -->
+    <section class="why" id="sobre" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="why__inner">
+
+          <div class="why__problem">
+            <span class="section-eyebrow section-eyebrow--danger">O que acontece sem mentoria</span>
+            <h2 class="section-title" id="why-heading">Estudar sozinho está custando sua aprovação</h2>
+            <p class="why__lead">Sem um plano estruturado, a maioria dos candidatos comete os mesmos erros que impedem a aprovação por anos.</p>
+
+            <ul class="why__list why__list--danger" role="list" aria-label="Problemas de estudar sem mentoria">
+              <li class="why__list-item">
+                <span class="why__icon why__icon--danger" aria-hidden="true">✗</span>
+                <div>
+                  <strong>Tempo desperdiçado</strong>
+                  <p>Horas estudando assuntos que representam menos de 5% da prova.</p>
+                </div>
+              </li>
+              <li class="why__list-item">
+                <span class="why__icon why__icon--danger" aria-hidden="true">✗</span>
+                <div>
+                  <strong>Foco nos assuntos errados</strong>
+                  <p>Sem análise do edital, você estuda o que parece importante — não o que a banca cobra.</p>
+                </div>
+              </li>
+              <li class="why__list-item">
+                <span class="why__icon why__icon--danger" aria-hidden="true">✗</span>
+                <div>
+                  <strong>Procrastinação constante</strong>
+                  <p>Sem rotina definida, qualquer distração vira motivo para não estudar hoje.</p>
+                </div>
+              </li>
+              <li class="why__list-item">
+                <span class="why__icon why__icon--danger" aria-hidden="true">✗</span>
+                <div>
+                  <strong>Desistência antes da aprovação</strong>
+                  <p>A falta de direção gera sensação de que o esforço não vale a pena.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="why__divider" aria-hidden="true">
+            <span>vs</span>
+          </div>
+
+          <div class="why__solution">
+            <span class="section-eyebrow section-eyebrow--success">Com a Seja Aprovado</span>
+            <h3 class="why__solution-title">Estudo com direção, estratégia e resultado</h3>
+
+            <ul class="why__list why__list--success" role="list" aria-label="Vantagens da mentoria Seja Aprovado">
+              <li class="why__list-item">
+                <span class="why__icon why__icon--success" aria-hidden="true">✔</span>
+                <div>
+                  <strong>Direção clara desde o primeiro dia</strong>
+                  <p>Cronograma pronto na primeira semana. Você sabe exatamente o que estudar e quando.</p>
+                </div>
+              </li>
+              <li class="why__list-item">
+                <span class="why__icon why__icon--success" aria-hidden="true">✔</span>
+                <div>
+                  <strong>Organização que gera constância</strong>
+                  <p>Rotina estruturada para que a disciplina vire hábito — não força de vontade.</p>
+                </div>
+              </li>
+              <li class="why__list-item">
+                <span class="why__icon why__icon--success" aria-hidden="true">✔</span>
+                <div>
+                  <strong>Acompanhamento que mantém o foco</strong>
+                  <p>Mentores ao seu lado para ajustar a rota, tirar dúvidas e manter você avançando.</p>
+                </div>
+              </li>
+              <li class="why__list-item">
+                <span class="why__icon why__icon--success" aria-hidden="true">✔</span>
+                <div>
+                  <strong>Estratégia que acelera a aprovação</strong>
+                  <p>Método baseado no que aprovados fazem. Cada hora de estudo com propósito real.</p>
+                </div>
+              </li>
+            </ul>
+
+            <a
+              href="https://wa.me/558187964044"
+              class="btn btn--primary btn--lg"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Quero estudar com estratégia — abrir WhatsApp"
+            >
+              QUERO ESTUDAR COM ESTRATÉGIA
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="testimonials" id="depoimentos" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Quem já passou sabe</span>
+          <h2 class="section-title" id="testimonials-heading">Resultados que falam por si</h2>
+          <p class="section-subtitle">Cada depoimento é a história de alguém que parou de tentar sozinho e começou a estudar com método.</p>
+        </div>
+
+        <div class="testimonials__grid" role="list">
+
+          <article class="testimonial-card" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "Tentei por dois anos sozinho e não passava. Com o cronograma da Seja Aprovado, em oito meses fui aprovado em primeiro lugar. A diferença foi a organização e o acompanhamento de perto."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">MR</div>
+              <div class="testimonial-card__info">
+                <cite class="testimonial-card__name">Marcos Rodrigues</cite>
+                <span class="testimonial-card__role">Aprovado — Polícia Federal</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "O que mais me ajudou foi saber exatamente o que estudar cada dia. Sem aquela angústia de não saber por onde começar. O método é sério e os professores são presentes de verdade."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">AS</div>
+              <div class="testimonial-card__info">
+                <cite class="testimonial-card__name">Ana Santos</cite>
+                <span class="testimonial-card__role">Aprovada — SEFAZ-PE</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "Achei que estudar com mentoria era exagero. Hoje sei que era o único caminho. Economizei pelo menos um ano de preparo com o planejamento que recebi no primeiro mês."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">PL</div>
+              <div class="testimonial-card__info">
+                <cite class="testimonial-card__name">Paulo Lima</cite>
+                <span class="testimonial-card__role">Aprovado — TRF 5ª Região</span>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSORES -->
+    <section class="professors" id="professores" aria-labelledby="professors-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Quem vai te acompanhar</span>
+          <h2 class="section-title" id="professors-heading">Especialistas com histórico real de aprovações</h2>
+          <p class="section-subtitle">Você será acompanhado por professores que conhecem as bancas, os editais e o que realmente é cobrado nas provas.</p>
+        </div>
+
+        <div class="professors__grid" role="list">
+
+          <article class="professor-card" role="listitem">
+            <div class="professor-card__photo-wrapper">
+              <img
+                src="assets/professor-1.jpg"
+                alt="Foto do Professor de Língua Portuguesa da Seja Aprovado"
+                class="professor-card__photo"
+                width="120"
+                height="120"
+                loading="lazy"
+              />
+            </div>
+            <div class="professor-card__content">
+              <h3 class="professor-card__name">Prof. [Nome]</h3>
+              <span class="professor-card__specialty">Língua Portuguesa</span>
+              <p class="professor-card__bio">
+                Especialista em Língua Portuguesa para concursos públicos, com ampla experiência nas principais bancas do Brasil. Desenvolveu metodologia própria para resolução de questões de interpretação textual com alto índice de acertos.
+              </p>
+              <a
+                href="https://wa.me/558187964044"
+                class="btn btn--outline btn--sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Conhecer Professor de Língua Portuguesa no WhatsApp"
+              >
+                Conhecer
+              </a>
+            </div>
+          </article>
+
+          <article class="professor-card" role="listitem">
+            <div class="professor-card__photo-wrapper">
+              <img
+                src="assets/professor-2.jpg"
+                alt="Foto do Professor de Raciocínio Lógico da Seja Aprovado"
+                class="professor-card__photo"
+                width="120"
+                height="120"
+                loading="lazy"
+              />
+            </div>
+            <div class="professor-card__content">
+              <h3 class="professor-card__name">Prof. [Nome]</h3>
+              <span class="professor-card__specialty">Raciocínio Lógico</span>
+              <p class="professor-card__bio">
+                Referência em Raciocínio Lógico e Matemática para concursos, com domínio das abordagens mais cobradas pelas bancas CESPE, FCC e VUNESP. Transforma em simples aquilo que parece impossível.
+              </p>
+              <a
+                href="https://wa.me/558187964044"
+                class="btn btn--outline btn--sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Conhecer Professor de Raciocínio Lógico no WhatsApp"
+              >
+                Conhecer
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final" id="contato" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-final__inner">
+          <span class="section-eyebrow section-eyebrow--light">A decisão é sua</span>
+          <h2 class="cta-final__title" id="cta-heading">
+            Você pode continuar estudando sozinho...<br />
+            <span class="text-accent">ou começar hoje a estudar da forma correta.</span>
+          </h2>
+          <p class="cta-final__subtitle">
+            Cada semana que passa sem um plano é mais uma semana de atraso na sua aprovação. As vagas para a próxima turma são limitadas.
+          </p>
+
+          <a
+            href="https://wa.me/558187964044"
+            class="btn btn--primary btn--xl"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Quero falar no WhatsApp com a equipe Seja Aprovado"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.1 1.508 5.83L.057 23.945l6.304-1.427A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.86 9.86 0 01-5.03-1.376l-.36-.214-3.742.846.883-3.63-.235-.373A9.838 9.838 0 012.106 12C2.106 6.533 6.533 2.106 12 2.106S21.894 6.533 21.894 12 17.467 21.894 12 21.894z"/>
+            </svg>
+            QUERO FALAR NO WHATSAPP
+          </a>
+
+          <p class="cta-final__trust">
+            Resposta em até 5 minutos · Sem compromisso · Vagas limitadas
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div class="footer__brand">
+          <a href="#" class="navbar__logo" aria-label="Seja Aprovado — Início">
+            <span class="navbar__logo-badge" aria-hidden="true">SA</span>
+            <div class="navbar__logo-text">
+              <strong>SEJA APROVADO</strong>
+              <small>Mentoria para Concursos Públicos</small>
+            </div>
+          </a>
+          <p class="footer__tagline">
+            Transformando candidatos em aprovados através de método, estratégia e acompanhamento real.
+          </p>
+        </div>
+
+        <div class="footer__contact">
+          <h3 class="footer__contact-title">Fale conosco</h3>
+          <a
+            href="https://wa.me/558187964044"
+            class="footer__whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contato via WhatsApp"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.549 4.1 1.508 5.83L.057 23.945l6.304-1.427A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.86 9.86 0 01-5.03-1.376l-.36-.214-3.742.846.883-3.63-.235-.373A9.838 9.838 0 012.106 12C2.106 6.533 6.533 2.106 12 2.106S21.894 6.533 21.894 12 17.467 21.894 12 21.894z"/>
+            </svg>
+            +55 (81) 8796-4044
+          </a>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; <span id="footer-year"></span> Seja Aprovado. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    const backToTop = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('back-to-top--visible', window.scrollY > 400);
+    });
+  </script>
+
+</body>
+</html>
