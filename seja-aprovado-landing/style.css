@@ -70,6 +70,18 @@ html {
 body {
   font-family: var(--font-sans);
   background-color: var(--color-bg);
+  background-image: linear-gradient(
+    180deg,
+    #060911 0%,
+    #0a1230 14%,
+    #0d1b3e 30%,
+    #0a0c10 52%,
+    #170f08 74%,
+    #2a1608 92%,
+    #1f1006 100%
+  );
+  background-repeat: no-repeat;
+  background-attachment: scroll;
   color: var(--color-text-primary);
   line-height: 1.6;
   overflow-x: hidden;
@@ -387,6 +399,9 @@ body::before {
 
 .hero__video-wrapper {
   position: relative;
+  width: 100%;
+  max-width: 380px;
+  margin-inline: auto;
   border-radius: var(--radius-xl);
   overflow: hidden;
   border: 1px solid var(--color-border-light);
@@ -420,7 +435,8 @@ body::before {
 
 .hero__video {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
   border: none;
   display: block;
 }
@@ -430,13 +446,15 @@ body::before {
   color: var(--color-text-muted);
   text-align: center;
   line-height: 1.5;
+  max-width: 380px;
+  margin-inline: auto;
 }
 
 /* ── BENEFITS ─────────────────────────────────────────────── */
 
 .benefits {
   padding-block: var(--section-py);
-  background: var(--color-bg-alt);
+  background: rgba(15, 17, 23, 0.4);
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
 }
@@ -612,15 +630,15 @@ body::before {
 
 .testimonials {
   padding-block: var(--section-py);
-  background: var(--color-bg-alt);
+  background: rgba(15, 17, 23, 0.4);
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
 }
 
 .testimonials__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
 }
 
 .testimonial-card {
@@ -773,11 +791,88 @@ body::before {
   margin-bottom: 24px;
 }
 
+/* ── FAQ ──────────────────────────────────────────────────── */
+
+.faq {
+  padding-block: var(--section-py);
+}
+
+.faq__list {
+  max-width: 760px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq__item {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 4px 28px;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.faq__item:hover {
+  border-color: rgba(224,123,34,0.3);
+}
+
+.faq__item[open] {
+  background: var(--color-bg-card-hover);
+  border-color: rgba(224,123,34,0.35);
+}
+
+.faq__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 22px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq__question::-webkit-details-marker { display: none; }
+
+.faq__icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+}
+
+.faq__icon::before,
+.faq__icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: var(--color-accent);
+  transform: translate(-50%, -50%);
+  transition: transform var(--transition);
+}
+
+.faq__icon::before { width: 12px; height: 2px; }
+.faq__icon::after   { width: 2px; height: 12px; }
+
+.faq__item[open] .faq__icon::after { transform: translate(-50%, -50%) rotate(90deg) scaleY(0); }
+
+.faq__answer {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+  padding-bottom: 24px;
+  max-width: 640px;
+}
+
 /* ── CTA FINAL ────────────────────────────────────────────── */
 
 .cta-final {
   padding-block: var(--section-py);
-  background: var(--color-bg-alt);
+  background: rgba(15, 17, 23, 0.35);
   border-top: 1px solid var(--color-border);
   position: relative;
   overflow: hidden;
@@ -829,7 +924,7 @@ body::before {
 /* ── FOOTER ───────────────────────────────────────────────── */
 
 .footer {
-  background: #07080d;
+  background: rgba(7, 8, 13, 0.55);
   border-top: 1px solid var(--color-border);
   padding-top: 56px;
   padding-bottom: 32px;
@@ -970,42 +1065,23 @@ section + section::before {
 
 /* Tablet landscape */
 @media (max-width: 1024px) {
-  :root {
-    --section-py: 72px;
-  }
+  :root { --section-py: 72px; }
 
-  .hero__inner {
-    grid-template-columns: 1fr;
-    gap: 48px;
-  }
-
+  .hero__inner { grid-template-columns: 1fr; gap: 48px; }
   .hero__subtitle { max-width: 100%; }
-
   .hero__media { max-width: 580px; }
 
-  .benefits__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  .benefits__grid { grid-template-columns: repeat(2, 1fr); }
 
-  .why__inner {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
+  .why__inner { grid-template-columns: 1fr; gap: 0; }
+  .why__divider { margin: 24px auto; }
 
-  .why__divider {
-    margin: 24px auto;
-  }
-
-  .professors__grid {
-    grid-template-columns: 1fr;
-  }
+  .professors__grid { grid-template-columns: 1fr; }
 }
 
 /* Tablet portrait */
 @media (max-width: 768px) {
-  :root {
-    --section-py: 56px;
-  }
+  :root { --section-py: 56px; }
 
   .navbar__logo-text small { display: none; }
 
@@ -1016,15 +1092,9 @@ section + section::before {
 
   .hero__title { font-size: clamp(1.6rem, 6vw, 2.2rem); }
 
-  .benefits__grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
+  .benefits__grid { grid-template-columns: 1fr; gap: 16px; }
 
-  .testimonials__grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
+  .testimonials__grid { grid-template-columns: 1fr; gap: 20px; }
 
   .professor-card {
     flex-direction: column;
@@ -1033,11 +1103,7 @@ section + section::before {
     padding: 28px 24px;
   }
 
-  .footer__inner {
-    flex-direction: column;
-    gap: 32px;
-  }
-
+  .footer__inner { flex-direction: column; gap: 32px; }
   .footer__brand { max-width: 100%; }
 
   .whatsapp-float { bottom: 20px; right: 20px; }
@@ -1047,16 +1113,100 @@ section + section::before {
 /* Mobile */
 @media (max-width: 480px) {
   :root {
-    --container-px: 20px;
+    --container-px: 18px;
+    --section-py: 48px;
+    --navbar-h: 60px;
   }
 
-  .btn--xl  { width: 100%; font-size: 0.9rem; padding: 16px 24px; }
-  .btn--cta { width: 100%; }
+  /* Remove flash azul ao tocar em links no iOS */
+  a, button { -webkit-tap-highlight-color: transparent; }
 
+  /* Remove delay de 300ms em botões */
+  .btn { touch-action: manipulation; }
+
+  /* Navbar compacta */
+  .navbar__logo-badge { width: 30px; height: 30px; font-size: 0.68rem; }
+  .navbar__logo-text strong { font-size: 0.78rem; }
+  .navbar .btn--sm { font-size: 0.72rem; padding: 8px 12px; }
+
+  /* Hero */
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--navbar-h) + 32px);
+    padding-bottom: 52px;
+  }
+
+  .hero__inner { gap: 32px; }
+
+  .hero__title {
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+  }
+
+  .hero__subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+  }
+
+  .hero__benefits { gap: 8px; margin-bottom: 28px; }
+  .hero__benefit-item { font-size: 0.875rem; }
+
+  /* Botões CTA 100% de largura */
+  .btn--xl, .btn--cta {
+    width: 100%;
+    font-size: 0.92rem;
+    padding: 15px 20px;
+  }
+
+  /* Botão da navbar permanece compacto */
+  .navbar .btn { width: auto; }
+
+  /* Trust quebra linha e centraliza */
+  .hero__trust {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* Section headers */
+  .section-header { margin-bottom: 28px; }
+  .section-subtitle { font-size: 0.9rem; }
+
+  /* Benefits */
+  .benefit-card { padding: 22px 18px; }
+  .benefit-card__icon { width: 42px; height: 42px; margin-bottom: 16px; }
+
+  /* Why */
   .why__problem,
-  .why__solution { padding: 28px 20px; }
+  .why__solution { padding: 24px 18px; }
+  .why__solution-title { font-size: 1.15rem; }
+  .why__list { gap: 16px; margin-bottom: 28px; }
 
-  .section-header { margin-bottom: 36px; }
+  /* Testimonials */
+  .testimonial-card { padding: 24px 18px; }
 
-  .hero__benefits { gap: 10px; }
+  /* FAQ */
+  .faq__item { padding-inline: 18px; }
+  .faq__question { font-size: 0.875rem; padding-block: 18px; gap: 12px; }
+
+  /* Professors */
+  .professor-card {
+    padding: 24px 18px;
+    align-items: center;
+    text-align: center;
+  }
+  .professor-card__photo { margin-inline: auto; }
+  .professor-card .btn--outline { width: 100%; }
+
+  /* CTA final */
+  .cta-final__subtitle { font-size: 0.92rem; margin-bottom: 28px; }
+
+  /* Footer */
+  .footer { padding-top: 40px; padding-bottom: 24px; }
+  .footer__inner { gap: 24px; padding-bottom: 24px; margin-bottom: 20px; }
+
+  /* Float buttons menores e mais próximos da borda */
+  .whatsapp-float { width: 50px; height: 50px; bottom: 16px; right: 16px; }
+  .whatsapp-float svg { width: 24px; height: 24px; }
+  .back-to-top { bottom: 76px; right: 16px; }
 }
